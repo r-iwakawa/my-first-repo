@@ -1,0 +1,3 @@
+[submodule "practice-repo"]
+	path = practice-repo
+	url = https://github.com/r-iwakawa/practice-repo.git
